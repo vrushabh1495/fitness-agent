@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Local data (SQLite, cached wiki embeddings, etc.)
+data/
+# Keep the wiki folder structure tracked, but ignore its contents
+# (your personal notes stay local).
+!data/wiki/
+!data/wiki/**/
+data/wiki/**/*
+!data/wiki/**/.gitkeep
