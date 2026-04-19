@@ -1,17 +1,3 @@
-"""Thin Cloudflare Vectorize REST client.
-
-Stage 3 uses three operations:
-
-* ``upsert(vectors)``       — insert or replace by id.
-* ``query(vector, top_k)``  — cosine-similarity search, returns matches with
-  score and metadata.
-* ``delete_by_ids(ids)``    — remove vectors by id (useful for reindexing).
-
-Key Vectorize quirk we handle: the ``/upsert`` endpoint takes a **NDJSON**
-(newline-delimited JSON) body, *not* a JSON array. Each line is one vector
-object: ``{"id": "...", "values": [...], "metadata": {...}}``.
-"""
-
 from __future__ import annotations
 
 import json
